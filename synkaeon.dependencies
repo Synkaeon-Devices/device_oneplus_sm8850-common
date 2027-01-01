@@ -1,0 +1,61 @@
+[
+  {
+    "type": "kernel",
+    "version": "6.12"
+  },
+  {
+    "repository": "kernel_oneplus_sm8850",
+    "target_path": "kernel/platform/kernel-6.12/vendor/oneplus/sm8850",
+    "branch": "cnb"
+  },
+  {
+    "repository": "kernel_oneplus_sm8850-devicetrees",
+    "target_path": "kernel/platform/kernel-6.12/vendor/oneplus/sm8850-devicetrees",
+    "branch": "cnb"
+  },
+  {
+    "repository": "kernel_oneplus_sm8850-modules",
+    "target_path": "kernel/platform/kernel-6.12/vendor/oneplus/sm8850-modules",
+    "branch": "cnb"
+  },
+  {
+    "repository": "packages_apps_ViPER4AndroidFX",
+    "target_path": "packages/apps/ViPER4AndroidFX",
+    "branch": "cnb"
+  },
+  {
+    "repository": "hardware_oplus",
+    "target_path": "hardware/oplus",
+    "branch": "cnb"
+  },
+  {
+    "repository": "vendor_oneplus_sm8850-common",
+    "target_path": "vendor/oneplus/sm8850-common",
+    "branch": "cnb"
+  },
+  {
+    "repository": "device_oneplus_macan-camera",
+    "target_path": "device/oneplus/macan-camera",
+    "branch": "cnb"
+  },
+  {
+    "repository": "vendor_oneplus_macan-camera",
+    "target_path": "vendor/oneplus/macan-camera",
+    "branch": "cnb"
+  },
+  {
+    "repository": "vendor_oneplus_ir",
+    "target_path": "vendor/oneplus/ir",
+    "branch": "cnb"
+  },
+  {
+    "repository": "vendor_sony_dolby",
+    "target_path": "vendor/sony/dolby",
+    "branch": "cnb"
+  },
+  {
+    "repository": "packages_apps_PlusKey",
+    "target_path": "packages/apps/PlusKey",
+    "branch": "cnb"
+  }
+]
